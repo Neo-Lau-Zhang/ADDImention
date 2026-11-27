@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "adddi",
+  "version": "${version}",
+  "name": "Adddi Dimensions",
+  "description": "Adds /adddi to create void dimensions and /jumpdi to teleport between them.",
+  "authors": [
+    "Neo_Lau_Zhang"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "adddi.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "dev.adddi.AdddiMod"
+    ],
+    "client": [
+      "dev.adddi.client.AdddiClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "immersive_portals": "*"
+  }
+}
